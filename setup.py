@@ -35,7 +35,7 @@ setup(
         "yt-dlp==2023.1.6",
         "decorator==4.4.2",
         "idna<3a",
-        "python-dotenv==0.21.1",
+        "python-dotenv==1.2.2",
     ],
     entry_points={"console_scripts": ["bot = xenian.bot.bot:main"]},
 )
